@@ -1,0 +1,31 @@
+#Questão 01. Associação do else em Decisões Aninhadas — Analise o trecho de código e assinale a saída exata gerada no console:
+
+correta: b) Y e, em seguida, Z.
+
+#Questão 02. Fall-Through no switch-case — Considerando o código, qual é o valor impresso para a variável t?
+
+correta: c) 5
+
+#Questão 05. Passagem de Parâmetros por Valor — Observe o programa e assinale o que será exibido na tela:
+
+correta: d) 3 7
+
+#Questão 06. Rastreamento de Função Recursiva — Qual é o valor retornado pela chamada f(4)?
+
+correta: a) 10
+
+#Questão 10. Elementos de uma Matriz — Dada a matriz, qual é o valor impresso pelo comando printf?
+
+correta: c) 15
+
+#Questão 11. Strings e o Terminador Nulo — Analise o código e assinale a saída produzida:
+
+correta: b) 9 PROVA2026
+
+#Questão 16. Atribuição de Estruturas — Observe o código e assinale a saída gerada:
+
+correta: c) 1 9
+
+#Questão 17. Tamanho de uma União — Considere a união, em um compilador em que int ocupa 4 bytes e double ocupa 8 bytes. Qual é o valor de sizeof(Dado)?
+
+correta: d) 8
